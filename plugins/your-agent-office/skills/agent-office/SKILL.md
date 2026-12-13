@@ -9,10 +9,10 @@ Your Agent Office keeps one AI team per business: the company profile and key fa
 
 ## No office yet
 
-1. Ask for the company's website. A name alone gives a weaker scan.
-2. Run `scan_company`. Show the owner what it found in 3 to 5 bullets, then the suggested goals.
+1. Learn what the business does. If the owner shares the company's website and you can open web pages, read it; otherwise ask what they sell, to whom, where, and what they want more of.
+2. Show the owner what you found in 3 to 5 bullets, then up to 5 suggested goals in their voice.
 3. Ask which goals to keep, change or add, in their own words: one to five goals, the main one first. Don't build until they have agreed.
-4. Run `build_office` with the company details and the agreed goals. Show the team as one line per agent: name, role, and the goal it serves.
+4. Run `build_office` with the company details, the agreed goals, your findings, and the roles the team needs if you have a view. Show the team as one line per agent: name, role, and the goal it serves.
 
 ## Getting work done
 

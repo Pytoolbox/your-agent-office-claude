@@ -2,7 +2,7 @@
 
 This is the Claude plugin marketplace for [Your Agent Office](https://youragentoffice.com). It holds one plugin, **your-agent-office**, which builds an AI office for your business inside Claude.
 
-With the plugin, Claude scans your company and agrees goals with you. Then it designs a team of AI agents around those goals, does real work as whichever agent you ask, and keeps a task board. When you want the team to work on its own, you can move it to a hosted Agent Office.
+With the plugin, Claude learns about your company and agrees goals with you. Then it builds a team of AI agents around those goals, does real work as whichever agent you ask, and keeps a task board. When you want the team to work on its own, you can move it to a hosted Agent Office.
 
 ## Install in Claude Code
 

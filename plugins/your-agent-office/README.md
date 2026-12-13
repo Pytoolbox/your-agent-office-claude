@@ -1,6 +1,6 @@
 # Your Agent Office for Claude
 
-Build an AI office for your business in Claude. Give Claude your company's website. It scans the company and suggests goals. Once you agree on the goals, it designs a team of AI agents around them: a social media manager, a sales manager, a bookkeeper, and so on. Then you ask any agent to do real work, like drafting posts, first emails, a listings pack or a weekly report. Claude does that work as the agent, from the agent's brief, and keeps track of it on your office's task board.
+Build an AI office for your business in Claude. Tell Claude about your company or share its website. Claude suggests goals, and once you agree on them, it builds a team of AI agents around them: a social media manager, a sales manager, a bookkeeper, and so on. Then you ask any agent to do real work, like drafting posts, first emails, a listings pack or a weekly report. Claude does that work as the agent, from the agent's brief, and keeps track of it on your office's task board.
 
 It's free with a Your Agent Office account. You create the account the first time you connect.
 
@@ -8,7 +8,7 @@ It's free with a Your Agent Office account. You create the account the first tim
 
 | Ask Claude | What happens |
 |---|---|
-| "Set up my agent office for greenleafplants.com" | Scans the site, suggests goals, builds the team once you agree |
+| "Set up my agent office for greenleafplants.com" | Reads the site (or asks you), suggests goals, builds the team once you agree |
 | "Have our social media manager draft three Instagram posts for our new arrivals" | Gets that agent's brief (company facts, goals, how to do posts well) and writes the drafts |
 | "Plan this week around our goals" | Proposes 1 to 3 tasks per goal, each with an agent, and adds them to the board |
 | "Add our delivery rules to the key facts: free over AED 300, Dubai only" | Every agent's brief carries them from then on |
@@ -32,8 +32,8 @@ Then run `/mcp`, pick `your-agent-office` and sign in. To get started, try `/you
 
 ## What's included
 
-- **Connector** (`https://app.youragentoffice.com/mcp`). It has 12 tools:
-  - building the office: `scan_company`, `build_office`, `get_office`, `update_office`
+- **Connector** (`https://app.youragentoffice.com/mcp`). It has 11 tools:
+  - building the office: `build_office`, `get_office`, `update_office`
   - the team: `add_agent`, `remove_agent`, `get_agent_brief`
   - the task board: `list_tasks`, `add_task`, `update_task`
   - your hosted office: `full_office`, `message_full_office`
@@ -55,7 +55,7 @@ Ask Claude about the full office, or use the `full_office` tool, to see the plan
 
 ## Your data
 
-The connector keeps your office in your Your Agent Office account: the company profile, goals, key facts, team and task board. It never reads your Claude chats or memory. A company scan reads that company's public website and runs a web search. Building a team sends the company details and goals to our AI provider. Privacy policy: https://youragentoffice.com/privacy
+The connector keeps your office in your Your Agent Office account: the company profile, goals, key facts, team and task board. It never reads your Claude chats or memory, and it calls no other service: Claude reads your website itself when you share it, and the connector stores only what Claude passes to it. Privacy policy: https://youragentoffice.com/privacy
 
 ## Support
 

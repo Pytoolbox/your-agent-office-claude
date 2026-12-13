@@ -2,7 +2,7 @@
   "name": "your-agent-office",
   "displayName": "Your Agent Office",
   "version": "1.0.0",
-  "description": "Build an AI office for your business inside Claude: scan your company, agree on goals, get a team of AI agents (marketing, sales, operations, support and more) and have them do real work from their briefs, with a task board. When you want the team to work on its own, move it to a hosted Agent Office.",
+  "description": "Build an AI office for your business inside Claude: describe your company, agree on goals, get a team of AI agents (marketing, sales, operations, support and more) and have them do real work from their briefs, with a task board. When you want the team to work on its own, move it to a hosted Agent Office.",
   "author": {
     "name": "Your Agent Office",
     "email": "hello@youragentoffice.com",

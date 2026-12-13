@@ -10,7 +10,7 @@
     {
       "name": "your-agent-office",
       "source": "./plugins/your-agent-office",
-      "description": "Build an AI office for your business inside Claude: company scan, goals, a team of AI agents, their briefs and a task board.",
+      "description": "Build an AI office for your business inside Claude: company profile, goals, a team of AI agents, their briefs and a task board.",
       "category": "productivity"
     }
   ]
