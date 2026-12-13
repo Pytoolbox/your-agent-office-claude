@@ -9,7 +9,7 @@ It's free with a Your Agent Office account. You create the account the first tim
 | Ask Claude | What happens |
 |---|---|
 | "Set up my agent office for greenleafplants.com" | Scans the site, suggests goals, builds the team once you agree |
-| "Have Ivy draft three Instagram posts for our new arrivals" | Gets Ivy's brief (company facts, goals, how to do posts well) and writes the drafts |
+| "Have our social media manager draft three Instagram posts for our new arrivals" | Gets that agent's brief (company facts, goals, how to do posts well) and writes the drafts |
 | "Plan this week around our goals" | Proposes 1 to 3 tasks per goal, each with an agent, and adds them to the board |
 | "Add our delivery rules to the key facts: free over AED 300, Dubai only" | Every agent's brief carries them from then on |
 | "We need someone to chase unpaid invoices" | Adds a Credit Controller to the team |
