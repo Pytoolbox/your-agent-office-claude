@@ -1,0 +1,17 @@
+{
+  "name": "your-agent-office",
+  "description": "Your Agent Office for Claude: build an AI team for your business and put it to work.",
+  "owner": {
+    "name": "Your Agent Office",
+    "email": "hello@youragentoffice.com",
+    "url": "https://youragentoffice.com"
+  },
+  "plugins": [
+    {
+      "name": "your-agent-office",
+      "source": "./plugins/your-agent-office",
+      "description": "Build an AI office for your business inside Claude: company scan, goals, a team of AI agents, their briefs and a task board.",
+      "category": "productivity"
+    }
+  ]
+}

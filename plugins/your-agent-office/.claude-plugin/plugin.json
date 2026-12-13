@@ -1,0 +1,20 @@
+{
+  "name": "your-agent-office",
+  "displayName": "Your Agent Office",
+  "version": "1.0.0",
+  "description": "Build an AI office for your business inside Claude: scan your company, agree on goals, get a team of AI agents (marketing, sales, operations, support and more) and have them do real work from their briefs, with a task board. When you want the team to work on its own, move it to a hosted Agent Office.",
+  "author": {
+    "name": "Your Agent Office",
+    "email": "hello@youragentoffice.com",
+    "url": "https://youragentoffice.com"
+  },
+  "homepage": "https://youragentoffice.com",
+  "repository": "https://github.com/Pytoolbox/your-agent-office-claude",
+  "license": "MIT",
+  "keywords": ["small-business", "ai-team", "agents", "marketing", "sales", "operations", "task-board", "productivity"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/Pytoolbox/your-agent-office-claude#readme",
+  "supportUrl": "https://github.com/Pytoolbox/your-agent-office-claude/issues",
+  "privacyPolicyUrl": "https://youragentoffice.com/privacy",
+  "termsOfServiceUrl": "https://youragentoffice.com/terms"
+}

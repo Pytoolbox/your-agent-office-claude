@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "your-agent-office": {
+      "type": "http",
+      "url": "https://app.youragentoffice.com/mcp"
+    }
+  }
+}
