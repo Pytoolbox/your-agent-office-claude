@@ -15,7 +15,7 @@ Then run `/mcp`, pick `your-agent-office` and sign in. The first time, you can c
 
 ## Use it in Claude (web, desktop and mobile)
 
-Add the **Your Agent Office** connector from Claude's connectors directory. If it isn't listed for you, go to **Settings → Connectors → Add custom connector** and use the URL:
+Add [**Your Agent Office**](https://claude.ai/directory/your-agent-office) from Claude's directory. If it isn't listed for you, go to **Settings → Connectors → Add custom connector** and use the URL:
 
 ```
 https://app.youragentoffice.com/mcp

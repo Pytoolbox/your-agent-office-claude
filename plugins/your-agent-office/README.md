@@ -29,7 +29,7 @@ Everything the agents produce is a draft. Nothing is sent, posted, booked or pai
 
 Then run `/mcp`, pick `your-agent-office` and sign in. To get started, try `/your-agent-office:set-up-office yourcompany.com`.
 
-**Claude (web, desktop and mobile):** add the Your Agent Office connector from the connectors directory. If it isn't listed for you, add it yourself: go to **Settings → Connectors → Add custom connector**, use the URL `https://app.youragentoffice.com/mcp`, then **Connect** and sign in.
+**Claude (web, desktop and mobile):** add [Your Agent Office](https://claude.ai/directory/your-agent-office) from Claude's directory. If it isn't listed for you, add it yourself: go to **Settings → Connectors → Add custom connector**, use the URL `https://app.youragentoffice.com/mcp`, then **Connect** and sign in.
 
 ## What's included
 
