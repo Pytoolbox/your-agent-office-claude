@@ -32,11 +32,11 @@ Then run `/mcp`, pick `your-agent-office` and sign in. To get started, try `/you
 
 ## What's included
 
-- **Connector** (`https://app.youragentoffice.com/mcp`). It has 11 tools:
+- **Connector** (`https://app.youragentoffice.com/mcp`). It has 10 tools:
   - building the office: `build_office`, `get_office`, `update_office`
   - the team: `add_agent`, `remove_agent`, `get_agent_brief`
   - the task board: `list_tasks`, `add_task`, `update_task`
-  - your hosted office: `full_office`, `message_full_office`
+  - the hosted office: `full_office` (plans, and the status of a hosted office you already run)
 - **Skills:**
   - `agent-office`: how to run the office well
   - `set-up-office`: guided setup
@@ -44,18 +44,17 @@ Then run `/mcp`, pick `your-agent-office` and sign in. To get started, try `/you
 
 ## The office in Claude and the hosted office
 
-In Claude, the team works when you ask it to, during the conversation. A hosted Agent Office runs the same team on its own:
+In Claude, the team works when you ask it to, during the conversation. A hosted Agent Office is a paid plan on youragentoffice.com where the same team works on its own: each agent's regular duties run on a schedule, and every agent has a desk in a live 3D office.
 
-- Each agent's regular duties run on a schedule.
-- Agents have their own browser, which you sign in to your tools.
-- The office has its own email address. Finished work is emailed to you, and you can get updates on WhatsApp.
-- Every agent has a desk in a live 3D office.
+Ask Claude about the full office, or use the `full_office` tool, to see the plans. Its link opens setup on youragentoffice.com, already filled in from the office you built in Claude. Setup and payment happen there, never in Claude. If you already run a hosted office, `full_office` shows its status and a link to open it; you give it work in the office itself.
 
-Ask Claude about the full office, or use the `full_office` tool, to see the plans. Its link opens setup on youragentoffice.com, already filled in from the office you built in Claude. Payment happens there, never in Claude. If you already run a hosted office, Claude can show its status and pass it messages.
+## What the plugin runs, sends and fetches
 
-## Your data
-
-The connector keeps your office in your Your Agent Office account: the company profile, goals, key facts, team and task board. It never reads your Claude chats or memory, and it calls no other service: Claude reads your website itself when you share it, and the connector stores only what Claude passes to it. Privacy policy: https://youragentoffice.com/privacy
+- **Runs:** nothing on your machine. It has no hooks, scripts, packages or binaries: only the skills above (text) and one remote connector.
+- **Sends:** what Claude passes to the connector's tools (company profile, goals, findings, key facts, team, tasks and notes) goes to `https://app.youragentoffice.com/mcp`, our own server, and nowhere else. The connector calls no other service: no AI provider, no web pages, no email or messaging. It never reads your Claude chats, memory or files.
+- **Signs in:** with OAuth in your browser, to your own Your Agent Office account. The plugin uses no API keys, tokens or other credentials from your machine.
+- **Fetches:** nothing itself. When you share your website, Claude reads it in the conversation with its own tools, as it does without the plugin.
+- **Keeps:** your office in your Your Agent Office account (AWS, eu-west-1) until you ask us to delete it at hello@youragentoffice.com. Privacy policy: https://youragentoffice.com/privacy
 
 ## Support
 
