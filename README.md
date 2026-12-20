@@ -1,8 +1,8 @@
 # Your Agent Office: Claude plugin marketplace
 
-This is the Claude plugin marketplace for [Your Agent Office](https://youragentoffice.com). It holds one plugin, **your-agent-office**, which builds an AI office for your business inside Claude.
+This is the Claude plugin marketplace for [Your Agent Office](https://youragentoffice.com). It holds one plugin, **your-agent-office**, which sets up an AI team for your small business inside Claude.
 
-With the plugin, Claude learns about your company and agrees goals with you. Then it builds a team of AI agents around those goals, does real work as whichever agent you ask, and keeps a task board. When you want the team to work on its own, you can move it to a hosted Agent Office.
+With the plugin, Claude learns about your company and agrees goals with you. Then it builds a team of AI agents around those goals (marketing, sales, operations and admin), does real work as whichever agent you ask, and keeps a task board. When you want the team to work on its own, you can move it to a hosted Agent Office.
 
 ## Install in Claude Code
 
@@ -15,7 +15,7 @@ Then run `/mcp`, pick `your-agent-office` and sign in. The first time, you can c
 
 ## Use it in Claude (web, desktop and mobile)
 
-Add the **Your Agent Office** connector from Claude's connectors directory. Until the listing is live, go to **Settings → Connectors → Add custom connector** and use the URL:
+Add the **Your Agent Office** connector from Claude's connectors directory. If it isn't listed for you, go to **Settings → Connectors → Add custom connector** and use the URL:
 
 ```
 https://app.youragentoffice.com/mcp

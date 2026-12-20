@@ -1,6 +1,6 @@
 ---
 name: agent-office
-description: Run the user's Your Agent Office, an AI team for their business. Use it when they want to set up an AI team or office for their company, have one of their agents (for example their social media manager, sales manager or bookkeeper) do a piece of work, plan work around their business goals, or check or update the office's task board. Also use it when they ask about their hosted Agent Office. Needs the your-agent-office connector.
+description: Run the user's Your Agent Office, an AI team for their business. Use it when they want to set up an AI team, AI employees or a virtual office for their company; have one of their agents (for example their social media manager, sales manager or bookkeeper) draft posts, outreach emails, quote follow-ups, review replies or invoice reminders; plan the week around their business goals; or check or update the office's task board. Also use it when they ask about their hosted Agent Office. Needs the your-agent-office connector.
 ---
 
 # Running Your Agent Office

@@ -1,6 +1,6 @@
 # Your Agent Office for Claude
 
-Build an AI office for your business in Claude. Tell Claude about your company or share its website. Claude suggests goals, and once you agree on them, it builds a team of AI agents around them: a social media manager, a sales manager, a bookkeeper, and so on. Then you ask any agent to do real work, like drafting posts, first emails, a listings pack or a weekly report. Claude does that work as the agent, from the agent's brief, and keeps track of it on your office's task board.
+Set up an AI team for your small business in Claude. Tell Claude about your company or share your website. Claude suggests goals, and once you agree, it builds a team of up to 8 AI agents around them, such as a social media manager, a sales manager, a bookkeeper or a credit controller. Then ask any agent for real work: social posts, outreach emails, follow-ups on quotes, review replies, invoice reminders or a weekly plan. Claude does that work as the agent, from the agent's brief, and keeps track of it on your office's task board. Your office keeps your company profile, goals and key facts between conversations, so you don't have to explain your business again.
 
 It's free with a Your Agent Office account. You create the account the first time you connect.
 
@@ -10,6 +10,7 @@ It's free with a Your Agent Office account. You create the account the first tim
 |---|---|
 | "Set up my agent office for greenleafplants.com" | Reads the site (or asks you), suggests goals, builds the team once you agree |
 | "Have our social media manager draft three Instagram posts for our new arrivals" | Gets that agent's brief (company facts, goals, how to do posts well) and writes the drafts |
+| "Have our sales manager write follow-ups to the quotes we sent last week" | Gets that agent's brief and drafts one follow-up for each quote you list |
 | "Plan this week around our goals" | Proposes 1 to 3 tasks per goal, each with an agent, and adds them to the board |
 | "Add our delivery rules to the key facts: free over AED 300, Dubai only" | Every agent's brief carries them from then on |
 | "We need someone to chase unpaid invoices" | Adds a Credit Controller to the team |
@@ -28,7 +29,7 @@ Everything the agents produce is a draft. Nothing is sent, posted, booked or pai
 
 Then run `/mcp`, pick `your-agent-office` and sign in. To get started, try `/your-agent-office:set-up-office yourcompany.com`.
 
-**Claude (web, desktop and mobile):** add the Your Agent Office connector from the connectors directory. Until the listing is live, add it yourself: go to **Settings → Connectors → Add custom connector**, use the URL `https://app.youragentoffice.com/mcp`, then **Connect** and sign in.
+**Claude (web, desktop and mobile):** add the Your Agent Office connector from the connectors directory. If it isn't listed for you, add it yourself: go to **Settings → Connectors → Add custom connector**, use the URL `https://app.youragentoffice.com/mcp`, then **Connect** and sign in.
 
 ## What's included
 

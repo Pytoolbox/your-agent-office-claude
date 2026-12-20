@@ -1,6 +1,6 @@
 ---
 name: set-up-office
-description: Set up the user's AI office for their company. It learns what the business does, agrees goals with the owner, builds the team and gives everyone a first task. Use it when the user asks to set up, create or start their agent office or AI team.
+description: Set up the user's AI office for their company. It learns what the business does, agrees goals with the owner, builds the team and gives everyone a first task. Use it when the user asks to set up, create or start their agent office or AI team, or to hire AI employees for their business.
 ---
 
 # Set up the office
