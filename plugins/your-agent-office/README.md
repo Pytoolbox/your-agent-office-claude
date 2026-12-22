@@ -49,6 +49,8 @@ In Claude, the team works when you ask it to, during the conversation. A hosted 
 
 Ask Claude about the full office, or use the `full_office` tool, to see the plans. Its link opens setup on youragentoffice.com, already filled in from the office you built in Claude. Setup and payment happen there, never in Claude. If you already run a hosted office, `full_office` shows its status and a link to open it; you give it work in the office itself.
 
+If you own a hosted office, or were added to help manage one, you don't need to build another: Claude works with that office's team, from their briefs. Its company details, goals and team are changed in the hosted office. The task board and key facts Claude keeps for it are shared with its owner and managers, and don't reach the hosted office or its agents.
+
 ## What the plugin runs, sends and fetches
 
 - **Runs:** nothing on your machine. It has no hooks, scripts, packages or binaries: only the skills above (text) and one remote connector.

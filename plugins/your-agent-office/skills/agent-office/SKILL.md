@@ -36,6 +36,8 @@ Some requests need the team to work on its own: work on a schedule, or while the
 
 If the owner already runs a hosted office, `full_office` shows its status, its open questions and the link to open it. To give that team work, the owner opens the office and tells them there.
 
+Someone who owns a hosted office, or helps manage one, works with it here too: `get_office` shows it and its agents' briefs work as usual. Its company details, goals and team are changed in the hosted office itself. The task board and key facts kept here are shared with its owner and managers, and don't reach the hosted office or its agents, so say so when you add a task for one of them. With more than one office, `update_office` with `office` switches between them.
+
 ## Style
 
 - Talk about the agents by their first names, the way the owner does: "Ivy drafted three posts".
