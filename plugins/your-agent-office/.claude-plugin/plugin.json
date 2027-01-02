@@ -1,7 +1,7 @@
 {
   "name": "your-agent-office",
   "displayName": "Your Agent Office",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Set up an AI team for your small business in Claude: agents for marketing, sales, operations and admin, built around your goals, who draft real work from their briefs and track it on a task board. Move the team to a hosted office when you want it to work on a schedule.",
   "author": {
     "name": "Your Agent Office",
